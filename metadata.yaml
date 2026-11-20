@@ -1,7 +1,7 @@
 homepage: "https://www.consentiam.eu"
 documentation: "https://www.consentiam.eu/docs/gtm"
 versions:
-  - sha: 3fefc10
+  - sha: 3fefc10ba1a75a3fc5c674873fc3cc88fe13a16b
     changeNotes: "v2.4.0 - Fix Clarity consentv2 + createArgumentsQueue + UET dos-pasos"
-  - sha: e0f2e30
+  - sha: e0f2e30174af76d47e9936ec7d3c2ac6223b2423
     changeNotes: "Initial release v2.2.0"
